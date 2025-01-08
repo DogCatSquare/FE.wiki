@@ -32,34 +32,36 @@
 - if, when, for and while
 - 괄호 앞에는 공백을 추가하지 않는다.
 
-> class A(val x: Int)
-fun foo(x: Int) { ... }
-fun bar() {
-    foo(1)
-}
+`class A(val x: Int)`
+
+`fun foo(x: Int) { ... }`
+
+`fun bar() {`
+    `foo(1)`
+`}`
 
 - (, [ 뒤에 또는 ), ] 전에 공백을 추가하지 않는다.
 - . 또는 ?. 주위에 공백을 추가하지 않는다.
 
-> foo.bar().filter { it > 2 }.joinToString()  
-foo?.bar()
+`foo.bar().filter { it > 2 }.joinToString()  `
+`foo?.bar()`
 
 - 주석 // 뒤에 공백을 추가한다.
 
-> // 주석을 추가한다.
+`// 주석을 추가한다.`
 
 ## 3.2 Property formatting
 
 - 매우 간단한 읽기 전용 속성의 경우 한 줄 형식을 고려하도록 한다.
 
-> val isEmpty: Boolean get() = size == 0
+`val isEmpty: Boolean get() = size == 0`
 
 - 복잡한 속성의 경우 항상 get 및 set 키워드를 별도의 줄에 넣는다.
 
->val foo: String
-    get() { /*...*/ }
+`val foo: String`
+    `get() { /*...*/ }`
 
 - initializer가 있는 속성의 경우 initializer가 길면 등호 다음에 줄 바꿈을 추가하고 initializer를 4칸만큼 들여쓴다.
 
->private val defaultCharset: Charset? =
-    EncodingRegistry.getInstance().getDefaultCharsetForPropertiesFiles(file)
+`private val defaultCharset: Charset? =`
+    `EncodingRegistry.getInstance().getDefaultCharsetForPropertiesFiles(file)`
