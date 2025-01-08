@@ -1,4 +1,4 @@
-## Commit Convention
+# Commit Convention
 커밋 메시지 구조는 크게 3가지로 나뉜다(제목, 본문, 꼬리말)
 
 >type: Subject -> 제목  
@@ -16,7 +16,7 @@ Resolves: #1
 
 <br>
 
-# ✏️ Type<br>
+## ✏️ Type<br>
 **Type**	**설명**<br>
 Feat:	새로운 기능 추가 <br>
 Fix:	버그 수정 또는 typo <br>
@@ -32,8 +32,7 @@ Remove:	파일을 삭제하는 작업만 수행하는 경우<br>
 
 ------------------
 
-## **Branch Convention**
-<br>
+# **Branch Convention**
 
 1. **Main Branch**
     
@@ -43,6 +42,19 @@ Remove:	파일을 삭제하는 작업만 수행하는 경우<br>
     
     브랜치 이름 : Feature/<이슈번호>-<기능명> 브랜치 이름 예시 : Feature/1-login 기능 개발, 오류 수정 등에 사용되는 브랜치입니다.
 
-# PR 올릴 시
+------------------
+
+# **Pull requests Convention**
+
 - `[유형/#번호] what`
 - ex) Issue #11에 대해서 완료한 경우 : `[Feature/#11] 로그인뷰 api 연결`
+
+------------------
+
+# **Issue Convention**
+
+- 해당 사항에 맞게 이슈 탬플릿을 선택하여 작성한다.
+- `[유형/#번호] what`
+- ex) Issue #11에 대해서 완료한 경우 : `[Feature/#11] 로그인뷰 api 연결`
+
+
