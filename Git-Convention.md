@@ -16,7 +16,7 @@ Resolves: #1
 
 <br>
 
-✏️ Type<br>
+# ✏️ Type<br>
 **Type**	**설명**<br>
 Feat:	새로운 기능 추가 <br>
 Fix:	버그 수정 또는 typo <br>
