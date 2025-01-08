@@ -53,6 +53,8 @@ Remove:	파일을 삭제하는 작업만 수행하는 경우<br>
 
 # **Issue Convention**
 
+<img width="942" alt="스크린샷 2025-01-08 오후 8 20 27" src="https://github.com/user-attachments/assets/c4c865ff-9221-45fa-973d-33538a45ebf5" />
+
 - 해당 사항에 맞게 이슈 탬플릿을 선택하여 작성한다.
 - `[유형/#번호] what`
 - ex) Issue #11에 대해서 완료한 경우 : `[Feature/#11] 로그인뷰 api 연결`
