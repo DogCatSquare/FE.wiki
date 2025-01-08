@@ -40,23 +40,29 @@ if (elements != null) {
 - if, when, for and while
 - 괄호 앞에는 공백을 추가하지 않는다.
 
-`class A(val x: Int)`
+```
+class A(val x: Int)
 
-`fun foo(x: Int) { ... }`
+fun foo(x: Int) { ... }
 
-`fun bar() {`
-    `foo(1)`
-`}`
+fun bar() {
+    foo(1)
+}
+```
 
 - (, [ 뒤에 또는 ), ] 전에 공백을 추가하지 않는다.
 - . 또는 ?. 주위에 공백을 추가하지 않는다.
 
-`foo.bar().filter { it > 2 }.joinToString()  `
-`foo?.bar()`
+```
+foo.bar().filter { it > 2 }.joinToString()  
+foo?.bar()
+```
 
 - 주석 // 뒤에 공백을 추가한다.
 
-`// 주석을 추가한다.`
+```
+// 주석을 추가한다.
+```
 
 ## 3.2 Property formatting
 
@@ -66,10 +72,14 @@ if (elements != null) {
 
 - 복잡한 속성의 경우 항상 get 및 set 키워드를 별도의 줄에 넣는다.
 
-`val foo: String`
-    `get() { /*...*/ }`
+```
+val foo: String
+    get() { /*...*/ }
+```
 
 - initializer가 있는 속성의 경우 initializer가 길면 등호 다음에 줄 바꿈을 추가하고 initializer를 4칸만큼 들여쓴다.
 
-`private val defaultCharset: Charset? =`
-    `EncodingRegistry.getInstance().getDefaultCharsetForPropertiesFiles(file)`
+```
+private val defaultCharset: Charset? =
+    EncodingRegistry.getInstance().getDefaultCharsetForPropertiesFiles(file)
+```
